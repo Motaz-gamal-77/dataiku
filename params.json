@@ -139,20 +139,7 @@
     "useRemoteGit": true,
     "disableAutomaticTriggers": false,
     "integrations": {
-      "integrations": [
-        {
-          "active": true,
-          "hook": {
-            "type": "github",
-            "configuration": {
-              "useProxy": true,
-              "username": "Motaz-gamal-77",
-              "accessToken": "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",
-              "repository": "main/dataiku"
-            }
-          }
-        }
-      ]
+      "integrations": []
     },
     "flowBuildSettings": {
       "mergeSparkPipelines": false,
