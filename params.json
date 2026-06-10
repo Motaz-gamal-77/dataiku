@@ -138,7 +138,20 @@
     "gitCommitMode": "AUTO",
     "disableAutomaticTriggers": false,
     "integrations": {
-      "integrations": []
+      "integrations": [
+        {
+          "active": true,
+          "hook": {
+            "type": "github",
+            "configuration": {
+              "useProxy": true,
+              "username": "Motaz-gamal-77",
+              "accessToken": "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",
+              "repository": "dataiku"
+            }
+          }
+        }
+      ]
     },
     "flowBuildSettings": {
       "mergeSparkPipelines": false,
@@ -194,13 +207,11 @@
     "codeEnvs": {
       "python": {
         "mode": "INHERIT",
-        "preventOverride": false,
-        "envName": "Python36"
+        "preventOverride": false
       },
       "r": {
         "mode": "INHERIT",
-        "preventOverride": false,
-        "envName": "dku_haiku"
+        "preventOverride": false
       },
       "julia": {
         "mode": "INHERIT",
